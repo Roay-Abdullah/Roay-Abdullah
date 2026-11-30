@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Roy Muhammad Abdullah, DevSecOps and Cloud Computing, Faisalabad">
+<style>
+.lit{opacity:.18;animation:lit 5.4s ease-in-out infinite}
+@keyframes lit{0%,100%{opacity:.18}8%,22%{opacity:1}40%{opacity:.18}}
+.packet{animation:run 5.4s linear infinite}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(760px)}}
+.spin{transform-origin:725px 152px;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cursor{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.lit{opacity:1}.packet{display:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4faf9"/><stop offset="1" stop-color="#e2f2ef"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#0f766e" stop-opacity=".22"/><stop offset="1" stop-color="#0f766e" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#dcedeb" stroke-width="1"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="899" height="399" rx="18" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="899" height="399" rx="18" fill="url(#grid)" opacity=".55"/>
+<rect x=".5" y=".5" width="899" height="399" rx="18" fill="none" stroke="#b9d9d6"/>
+
+<text x="48" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#0f766e">$ whoami<tspan class="cursor"> _</tspan></text>
+<text x="46" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#0d2328">Roy Muhammad</text>
+<text x="46" y="188" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#0f766e">Abdullah</text>
+<text x="48" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="17" fill="#264a50">DevSecOps &amp; Cloud Computing</text>
+<text x="48" y="260" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#567479"># CS at FAST NUCES '28 · Faisalabad, Pakistan</text>
+
+<circle cx="725" cy="152" r="140" fill="url(#halo)"/>
+<polygon points="725.0,40.0 822.0,96.0 822.0,208.0 725.0,264.0 628.0,208.0 628.0,96.0" fill="none" stroke="#b9d9d6" stroke-width="1.5"/>
+<circle cx="725.0" cy="40.0" r="3.5" fill="#43898a"/><circle cx="822.0" cy="96.0" r="3.5" fill="#43898a"/><circle cx="822.0" cy="208.0" r="3.5" fill="#43898a"/><circle cx="725.0" cy="264.0" r="3.5" fill="#43898a"/><circle cx="628.0" cy="208.0" r="3.5" fill="#43898a"/><circle cx="628.0" cy="96.0" r="3.5" fill="#43898a"/>
+<polygon class="spin" points="725.0,66.0 799.5,109.0 799.5,195.0 725.0,238.0 650.5,195.0 650.5,109.0" fill="none" stroke="#43898a" stroke-width="1.5" stroke-dasharray="4 9"/>
+<polygon points="725.0,94.0 775.2,123.0 775.2,181.0 725.0,210.0 674.8,181.0 674.8,123.0" fill="#f4faf9" stroke="#0f766e" stroke-width="2.5"/>
+<text x="725" y="166" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#0d2328">RA</text>
+<circle r="5" fill="#0f766e"><animateMotion dur="9s" repeatCount="indefinite" path="M725.0,40.0 L822.0,96.0 L822.0,208.0 L725.0,264.0 L628.0,208.0 L628.0,96.0 Z"/></circle>
+
+<line x1="70" y1="336" x2="830" y2="336" stroke="#b9d9d6" stroke-width="2"/><circle cx="70" cy="336" r="9" fill="#f4faf9" stroke="#43898a" stroke-width="2"/><circle class="lit" style="animation-delay:0.0s" cx="70" cy="336" r="4" fill="#0f766e"/><text x="70" y="368" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#567479">code</text><circle cx="222" cy="336" r="9" fill="#f4faf9" stroke="#43898a" stroke-width="2"/><circle class="lit" style="animation-delay:0.9s" cx="222" cy="336" r="4" fill="#0f766e"/><text x="222" y="368" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#567479">test</text><circle cx="374" cy="336" r="9" fill="#f4faf9" stroke="#43898a" stroke-width="2"/><circle class="lit" style="animation-delay:1.8s" cx="374" cy="336" r="4" fill="#0f766e"/><text x="374" y="368" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#567479">build</text><circle cx="526" cy="336" r="9" fill="#f4faf9" stroke="#43898a" stroke-width="2"/><circle class="lit" style="animation-delay:2.7s" cx="526" cy="336" r="4" fill="#0f766e"/><text x="526" y="368" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#567479">secure</text><circle cx="678" cy="336" r="9" fill="#f4faf9" stroke="#43898a" stroke-width="2"/><circle class="lit" style="animation-delay:3.6s" cx="678" cy="336" r="4" fill="#0f766e"/><text x="678" y="368" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#567479">deploy</text><circle cx="830" cy="336" r="9" fill="#f4faf9" stroke="#43898a" stroke-width="2"/><circle class="lit" style="animation-delay:4.5s" cx="830" cy="336" r="4" fill="#0f766e"/><text x="830" y="368" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#567479">monitor</text>
+<circle class="packet" cx="70" cy="336" r="5" fill="#0f766e"/>
+</svg>
